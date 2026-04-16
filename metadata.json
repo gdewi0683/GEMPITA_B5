@@ -1,0 +1,7 @@
+{
+  "name": "GEMPITA - Game Pintar Matematika Perkalian",
+  "description": "A fun and interactive educational game to help children learn multiplication through visual concepts and engaging quizzes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
